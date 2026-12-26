@@ -44,14 +44,6 @@
 - الطباعة عبر USB OTG السلكية فقط؛ لا توجد طباعة شبكية أو لاسلكية.
 - الطباعة على الوجهين يدوية (تقليب الورق وإعادة إدخاله).
 
-## البناء
-
-يبنى التطبيق عبر GitHub Actions عند كل دفع إلى `main`، وتُنشر حزمة APK موقّعة في صفحة الإصدارات. للبناء محليًا:
-
-```bash
-./gradlew assembleRelease
-```
-
 ## البروتوكول والترخيص
 
 تستخدم الطابعة بروتوكول XQX المملوك، لذا لا يمكن إرسال نص أو صورة خام مباشرة. يحوّل التطبيق الصفحات داخليًا اعتمادًا على مولّد `foo2xqx` من مشروع OpenPrinting؛ راجع إشعارات ترخيص المصدر قبل إعادة توزيع أي جزء منه: https://github.com/OpenPrinting/foo2zjs
@@ -68,4 +60,3 @@ An Arabic-first Android app that prints PDF documents and images directly to an 
 <div align="center">
 بُني بواسطة <b>Instinct</b> · brought to you by Instinct
 </div>
-
